@@ -9,7 +9,7 @@ Mainly, it aims to be a learning tool able to clarify the inner workings of conc
  
 ## Concepts
 
-* [Routing](![Bicchiere](https://bicchiere.eu.pythonanywhere.com/static/img/bicchiere-rosso-2.jpg))
+* [Routing](https://github.com/sandy98/bicchiere/wiki/Bicchiere-routing)
 * Templating
 * Sessions
 * Middleware

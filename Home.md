@@ -10,9 +10,9 @@ Mainly, it aims to be a learning tool able to clarify the inner workings of conc
 ## Concepts
 
 * [Routing](https://github.com/sandy98/bicchiere/wiki/Bicchiere-routing)
-* Templating
-* Sessions
-* Middleware
+* [Templating](https://github.com/sandy98/bicchiere/wiki/Bicchiere-templates)
+* [Sessions](https://github.com/sandy98/bicchiere/wiki/Bicchiere-session)
+* [Middleware](https://github.com/sandy98/bicchiere/wiki/Bicchiere-middleware)
 
 
 
